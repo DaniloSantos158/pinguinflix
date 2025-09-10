@@ -86,6 +86,7 @@
                   class="form-control"
                   id="codigo"
                   name="codigo"
+                  placeholder="000"
                 />
               </div>
               <div class="form-group col-6">
@@ -117,6 +118,7 @@
                   id="sinopse"
                   name="sinopse"
                   rows="3"
+                  placeholder="Personagem é um soltado infiltrado na antiga união sovietica..."
                 ></textarea>
               </div>
             </div>
@@ -129,11 +131,18 @@
                   class="form-control"
                   id="direcao"
                   name="direcao"
+                  placeholder="James gun"
                 />
               </div>
               <div class="form-group col-4">
                 <label for="pais">País de origem:</label>
-                <input type="text" class="form-control" id="pais" name="pais" />
+                <input
+                  type="text"
+                  class="form-control"
+                  id="pais"
+                  name="pais"
+                  placeholder="Brasil"
+                />
               </div>
               <div class="form-group col-4">
                 <label for="ano">Ano de Lançamento:</label>
@@ -144,6 +153,7 @@
                   name="ano"
                   min="1800"
                   max="2100"
+                  placeholder="2017"
                 />
               </div>
             </div>
@@ -151,41 +161,39 @@
             <div class="form-row">
               <div class="form-group col-4">
                 <label for="duracao">Duração (min):</label>
-                <input
-                  type="number"
-                  class="form-control"
-                  id="duracao"
-                  name="duracao"
-                />
-              </div>
-              <div class="form-group col-4">
-                <label for="elenco">Elenco Principal:</label>
-                <input
-                  type="text"
-                  class="form-control"
-                  id="elenco"
-                  name="elenco"
-                />
+                <div class="input-group">
+                  <input
+                    type="number"
+                    class="form-control"
+                    id="duracao"
+                    name="duracao"
+                    placeholder="90"
+                    aria-describedby="addon"
+                  />
+                  <div class="input-group-append">
+                    <span class="input-group-text" id="addon">min</span>
+                  </div>
+                </div>
               </div>
               <div class="form-group col-4">
                 <label for="genero">Gênero:</label>
-                <select
+                <input
                   class="form-control"
+                  list="generos"
                   id="genero"
                   name="genero"
-                >
-                  <option value="">Selecione...</option>
+                  type="text"
+                  placeholder="Ação e Aventura"
+                />
+                <datalist id="generos">
                   <option value="01">Ação</option>
                   <option value="02">Aventura</option>
                   <option value="03">Comédia</option>
                   <option value="04">Românce</option>
                   <option value="05">Infântil</option>
                   <option value="06">Terror</option>
-                </select>
+                </datalist>
               </div>
-            </div>
-
-            <div class="form-row">
               <div class="form-group col-4">
                 <label for="classificacao">Classificação Indicativa:</label>
                 <select
@@ -201,6 +209,19 @@
                   <option value="18">+18</option>
                   <option value="20">+20</option>
                 </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group col-12">
+                <label for="elenco">Elenco Principal:</label>
+                <textarea
+                  class="form-control"
+                  id="elenco"
+                  name="elenco"
+                  rows="3"
+                  placeholder="John Cena; Scarlett Johanson; Dwayne..."
+                ></textarea>
               </div>
             </div>
           </fieldset>
